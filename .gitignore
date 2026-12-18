@@ -1,0 +1,31 @@
+# Byte-compiled / virtual environments / PyCharm
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.idea/
+*.iml
+
+# Environment & secrets
+.env
+
+# Raw & large generated data (keep structure via .gitkeep if needed)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Tableau local temp files & large extracts
+*.tde
+*.hyper
+*.twb~
+* [Ff]older/
